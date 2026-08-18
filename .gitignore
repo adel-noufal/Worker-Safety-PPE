@@ -1,0 +1,28 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+env/
+venv/
+
+# VSCode
+.vscode/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Large ML artifacts (comment out if you want to commit model weights)
+Models/
+Datasets/
+*.pt
+*.onnx
+
+# Environment files
+.env
+
+# Logs
+*.log
