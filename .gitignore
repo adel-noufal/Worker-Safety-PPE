@@ -7,22 +7,32 @@ __pycache__/
 .venv/
 env/
 venv/
+ENV/
 
-# VSCode
+# IDE & Editor files
 .vscode/
+.idea/
 
 # System files
 .DS_Store
 Thumbs.db
 
-# Large ML artifacts (comment out if you want to commit model weights)
+# Presentation files (excluded from repository)
+Presentation/
+*.pptx
+*.ppt
+*.html
+
+# Large ML artifacts & Datasets
 Models/
 Datasets/
-*.pt
+*.zip
 *.onnx
 
-# Environment files
+# Environment & Config files
 .env
 
-# Logs
+# Logs & Cache
 *.log
+.runs/
+runs/
